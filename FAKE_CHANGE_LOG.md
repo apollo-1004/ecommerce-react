@@ -3,3 +3,4 @@
 2020-06-01 10:14:39 +0000 - Fixed issue with file downloads
 2020-06-01 10:04:23 +0000 - Added support for file uploads
 2020-06-02 14:16:06 +0000 - Refactored CSS for improved styling
+2020-06-02 16:40:14 +0000 - Fixed issue with file permissions
