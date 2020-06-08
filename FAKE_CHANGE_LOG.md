@@ -10,3 +10,4 @@
 2020-06-07 08:40:18 +0000 - Implemented password hashing for user authentication
 2020-06-07 17:38:53 +0000 - Fixed issue with memory
 2020-06-08 08:51:26 +0000 - Refactored code for better code organization
+2020-06-08 14:04:02 +0000 - Fixed broken links in documentation
