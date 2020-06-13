@@ -16,3 +16,4 @@
 2020-06-12 13:50:41 +0000 - Added error handling for edge case
 2020-06-12 20:50:22 +0000 - Fixed issue with database connection pooling
 2020-06-13 15:32:27 +0000 - Implemented search functionality
+2020-06-13 18:18:09 +0000 - Added support for geolocation
