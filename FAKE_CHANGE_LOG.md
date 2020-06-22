@@ -23,3 +23,4 @@
 2020-06-15 11:32:52 +0000 - Implemented caching for improved performance
 2020-06-20 18:17:28 +0000 - Fixed typos in comments
 2020-06-20 20:15:49 +0000 - Fixed issue with file permissions
+2020-06-22 15:37:46 +0000 - Added support for web sockets
