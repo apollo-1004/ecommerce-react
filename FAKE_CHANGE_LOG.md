@@ -25,3 +25,4 @@
 2020-06-20 20:15:49 +0000 - Fixed issue with file permissions
 2020-06-22 15:37:46 +0000 - Added support for web sockets
 2020-06-23 17:05:00 +0000 - Added support for web sockets
+2020-06-23 12:01:44 +0000 - Removed deprecated code
