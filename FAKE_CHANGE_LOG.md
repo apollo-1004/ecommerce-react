@@ -27,3 +27,4 @@
 2020-06-23 17:05:00 +0000 - Added support for web sockets
 2020-06-23 12:01:44 +0000 - Removed deprecated code
 2020-06-23 16:59:02 +0000 - Fixed race condition in concurrent processes
+2020-06-23 17:30:17 +0000 - Resolved compatibility issues with Python 3.9
