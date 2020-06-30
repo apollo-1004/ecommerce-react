@@ -29,3 +29,4 @@
 2020-06-23 16:59:02 +0000 - Fixed race condition in concurrent processes
 2020-06-23 17:30:17 +0000 - Resolved compatibility issues with Python 3.9
 2020-06-30 10:37:14 +0000 - Added support for OAuth authentication
+2020-06-30 13:20:42 +0000 - Implemented feature toggle functionality
