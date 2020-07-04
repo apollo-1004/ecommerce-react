@@ -31,3 +31,4 @@
 2020-06-30 10:37:14 +0000 - Added support for OAuth authentication
 2020-06-30 13:20:42 +0000 - Implemented feature toggle functionality
 2020-06-30 10:07:56 +0000 - Fixed issue with infinite scroll
+2020-07-04 15:38:31 +0000 - Refactored database queries
