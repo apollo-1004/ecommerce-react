@@ -33,3 +33,4 @@
 2020-06-30 10:07:56 +0000 - Fixed issue with infinite scroll
 2020-07-04 15:38:31 +0000 - Refactored database queries
 2020-07-04 13:39:24 +0000 - Updated dependencies to latest versions
+2020-07-04 19:50:21 +0000 - Optimized database schema
