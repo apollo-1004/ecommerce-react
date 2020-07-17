@@ -41,3 +41,4 @@
 2020-07-14 19:47:37 +0000 - Resolved merge conflicts
 2020-07-14 10:33:25 +0000 - Optimized performance of sorting algorithm
 2020-07-14 08:02:04 +0000 - Fixed issue with infinite scroll
+2020-07-17 19:32:34 +0000 - Added logging for debugging purposes
