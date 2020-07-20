@@ -45,3 +45,4 @@
 2020-07-17 13:15:11 +0000 - Implemented client-side validation for forms
 2020-07-17 20:45:20 +0000 - Refactored code to adhere to PEP 8 guidelines
 2020-07-17 11:23:39 +0000 - Implemented search functionality
+2020-07-20 10:23:22 +0000 - Implemented password hashing for user authentication
