@@ -48,3 +48,4 @@
 2020-07-20 10:23:22 +0000 - Implemented password hashing for user authentication
 2020-07-20 16:01:52 +0000 - Fixed broken links in documentation
 2020-07-20 10:22:51 +0000 - Implemented client-side validation for forms
+2020-07-21 17:52:25 +0000 - Added support for dark mode
