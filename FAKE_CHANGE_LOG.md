@@ -50,3 +50,4 @@
 2020-07-20 10:22:51 +0000 - Implemented client-side validation for forms
 2020-07-21 17:52:25 +0000 - Added support for dark mode
 2020-07-21 18:25:25 +0000 - Removed deprecated code
+2020-07-21 18:44:22 +0000 - Added support for dark mode
