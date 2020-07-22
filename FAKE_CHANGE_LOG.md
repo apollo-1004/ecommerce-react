@@ -52,3 +52,4 @@
 2020-07-21 18:25:25 +0000 - Removed deprecated code
 2020-07-21 18:44:22 +0000 - Added support for dark mode
 2020-07-22 18:31:28 +0000 - Added unit tests for authentication module
+2020-07-22 19:22:28 +0000 - Optimized database schema
