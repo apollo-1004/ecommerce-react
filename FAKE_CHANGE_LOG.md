@@ -56,3 +56,4 @@
 2020-07-22 18:26:48 +0000 - Implemented RESTful API endpoints
 2020-07-29 19:43:25 +0000 - Updated configuration settings
 2020-07-29 17:13:18 +0000 - Added support for web sockets
+2020-07-29 09:43:22 +0000 - Implemented audit logging
