@@ -57,3 +57,4 @@
 2020-07-29 19:43:25 +0000 - Updated configuration settings
 2020-07-29 17:13:18 +0000 - Added support for web sockets
 2020-07-29 09:43:22 +0000 - Implemented audit logging
+2020-07-29 13:30:39 +0000 - Refactored code to adhere to PEP 8 guidelines
