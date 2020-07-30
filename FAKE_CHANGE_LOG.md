@@ -60,3 +60,4 @@
 2020-07-29 13:30:39 +0000 - Refactored code to adhere to PEP 8 guidelines
 2020-07-30 15:42:07 +0000 - Implemented password hashing for user authentication
 2020-07-30 17:58:16 +0000 - Implemented client-side pagination
+2020-07-30 15:42:01 +0000 - Fixed broken integration tests
