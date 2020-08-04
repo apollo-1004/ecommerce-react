@@ -68,3 +68,4 @@
 2020-07-31 19:20:43 +0000 - Implemented client-side validation for forms
 2020-08-04 11:06:26 +0000 - Implemented role-based access control
 2020-08-04 10:47:21 +0000 - Refactored code for better code organization
+2020-08-04 09:20:49 +0000 - Added support for user avatars
