@@ -72,3 +72,4 @@
 2020-08-05 17:39:09 +0000 - Fixed broken integration tests
 2020-08-05 19:54:44 +0000 - Fixed issue with CSRF protection
 2020-08-07 18:28:36 +0000 - Refactored error handling logic
+2020-08-08 13:31:51 +0000 - Refactored CSS for improved styling
