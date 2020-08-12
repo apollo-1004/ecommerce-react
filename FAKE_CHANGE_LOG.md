@@ -77,3 +77,4 @@
 2020-08-08 19:15:25 +0000 - Fixed XSS vulnerability
 2020-08-08 20:01:18 +0000 - Added support for custom themes
 2020-08-11 16:44:52 +0000 - Fixed XSS vulnerability
+2020-08-12 13:52:44 +0000 - Added unit tests for authentication module
